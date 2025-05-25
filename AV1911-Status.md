@@ -1,5 +1,18 @@
+## Project Milestones
+### as of 25 May 2025
+
+|Step|Completion|
+|----|----------|
+|USFM/PSFM tagging| .85 |
+|[New Testament](https://archive.org/details/eng-b-06-av-1911-pd) | .7|
+|Text Bible | .1 |
+|Study Bible | .1|
+|Chronological Bible | .1|
+|Gospel Report |.1|
+|Early Church Report | .1|
+
+
 # Current Status
-### as of 2 May 2025
 
 | **Title**           | **Ch**   | **TxCk** | **TxRv** | **¶** | **add** | **x** | **f** | **cd** | **h8** | **Int** | **UID** | **UIN** | **PIN** | **OO** | **HebO** | **HisO** |
 | ------------------- | -------- | -------- | -------- | ----- | ------- | ----- | ----- | ------ | ------ | ------- | ------- | ------- | ------- | ------ | -------- | -------- |
