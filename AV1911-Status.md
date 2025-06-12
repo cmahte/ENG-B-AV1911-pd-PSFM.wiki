@@ -1,14 +1,14 @@
 ## Project Milestones
-### as of 25 May 2025
+### as of 12 June 2025
 
 |Step|Completion|
 |----|----------|
-|USFM/PSFM tagging| .85 |
+|USFM/PSFM tagging| .90 |
 |[New Testament](https://archive.org/details/eng-b-06-av-1911-pd) | .7|
-|Text Bible | .1 |
+|Text Bible | .3 |
 |Study Bible | .1|
 |Chronological Bible | .1|
-|Gospel Report |.1|
+|Gospel Report |.2|
 |Early Church Report | .1|
 
 
@@ -33,7 +33,7 @@
 | Law Back Matter     | **<br>** | na       |          |       | na      |       |       |        |        |         |         |         |         |        | B107     | B214     |
 | History A Back      | **<br>** | na       |          |       | na      |       |       |        |        |         |         |         |         |        | B122     | B215     |
 | Prophets Intro      | **<br>** | 0.1      |          |       | na      |       |       |        |        | 0       | INT     |         |         |        | B131     | B216     |
-| Isaiah              | **66**   | 0.5      |          | 0.5   | 0.3     | 0.1   | 0.1   | 0.5    | 0.1    | 0.5     | ISA     | 23      | 23      | 23     | B132     | B217     |
+| Isaiah              | **66**   | 1        |          | 0.5   | 0.7     | 0.1   | 0.1   | 0.5    | 0.1    | 0.5     | ISA     | 23      | 23      | 23     | B132     | B217     |
 | Jeremiah            | **52**   | 0        |          | 0.5   | 0.2     | 0.1   | 0.1   | 0.5    | 0.1    | 0.5     | JER     | 24      | 24      | 24     | B133     | B218     |
 | Ezekiel             | **48**   | 0        |          | 0.5   | 0.2     | 0.1   | 0.1   | 0.5    | 0.1    | 0.1     | EZK     | 26      | 26      | 26     | B135     | B219     |
 | Hosea               | **14**   | 1        |          | 0.5   | 0.7     | 0.1   | 0.1   | 0.5    | 0.1    | 0.1     | HOS     | 28      | 28      | 28     | B137     | B220     |
@@ -114,10 +114,10 @@
 | **f**    | Translation footnotes from AV1611
 | **cd**   | Chapter Indices from AV1611 
 | **h8**   | Page Arguments (text describing key event/topic in header) 
-| **Int**  | Bible Book Introduction 
-| **UID**  | SFM 3 letter code
-| **UIN**  | USFM numeric code
-| **PIN**  | PSFM numeric code
+| **Int**  | Bible Book Introductions  
+| **UID**  | SFM 3 letter code (Alpha)
+| **UIN**  | USFM numeric code (DEC)
+| **PIN**  | PSFM numeric code (HEX)
 | **OO**   | original order (in AV1911)
 | **CanO** | Canonical Order 
 | **HisO** | Historical Order 
