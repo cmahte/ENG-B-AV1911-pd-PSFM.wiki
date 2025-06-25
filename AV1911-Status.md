@@ -1,6 +1,20 @@
 ## Project Milestones
 ### as of 12 June 2025
 
+The status of this edition:
+
+- HAS been through OCR correction, and should be free of optical defects.
+- HAS had markup for 'added words' included.
+- HAS had Pilcrows placed where the AV1911 inserts Semantic division for "paragraph" breaks. 
+- Has NOT had crossreferences defined or included
+- Has NOT had "hebraisms greekisms" defined or included
+
+In addition to the text of the 1911, here is the status of the following 'helps' originally commissioned by King James for the AV1611, which are planned for the AV1911:
+
+- HAS had chapter Indices defined.  However, these need language checks, and the indices are separate from the body text
+- 'Arguments' ,or page top running topical heading, are in progress.
+- Has NOT had maps or geneologies defined. 
+
 |Step|Completion|
 |----|----------|
 |USFM/PSFM tagging| .90 |
@@ -35,7 +49,7 @@
 | Prophets Intro      | **<br>** | 0.1      |          |       | na      |       |       |        |        | 0       | INT     |         |         |        | B131     | B216     |
 | Isaiah              | **66**   | 1        |          | 0.5   | 0.7     | 0.1   | 0.1   | 0.5    | 0.1    | 0.5     | ISA     | 23      | 23      | 23     | B132     | B217     |
 | Jeremiah            | **52**   | 1        |          | 0.5   | 0.7     | 0.1   | 0.1   | 0.5    | 0.1    | 0.5     | JER     | 24      | 24      | 24     | B133     | B218     |
-| Ezekiel             | **48**   | 0        |          | 0.5   | 0.2     | 0.1   | 0.1   | 0.5    | 0.1    | 0.1     | EZK     | 26      | 26      | 26     | B135     | B219     |
+| Ezekiel             | **48**   | 1        |          | 0.5   | 0.7     | 0.1   | 0.1   | 0.5    | 0.1    | 0.1     | EZK     | 26      | 26      | 26     | B135     | B219     |
 | Hosea               | **14**   | 1        |          | 0.5   | 0.7     | 0.1   | 0.1   | 0.5    | 0.1    | 0.1     | HOS     | 28      | 28      | 28     | B137     | B220     |
 | Joel                | **3**    | 1        |          | 0.5   | 0.7     | 0.1   | 0.1   | 0.5    | 0.1    | 0.1     | JOL     | 29      | 29      | 29     | B138     | B221     |
 | Amos                | **9**    | 1        |          | 0.5   | 0.7     | 0.1   | 0.1   | 0.5    | 0.1    | 0.1     | AMO     | 30      | 30      | 30     | B139     | B222     |
